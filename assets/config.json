@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "cloudBankRepo": "WasteRoadJ/PracticeMaster/main/assets/banks",
+  "testBankUrl": "https://raw.githubusercontent.com/WasteRoadJ/PracticeMaster/main/测试题库.xlsx",
+  "noticeUrl": "https://raw.githubusercontent.com/WasteRoadJ/PracticeMaster/main/assets/notice.txt"
+}
