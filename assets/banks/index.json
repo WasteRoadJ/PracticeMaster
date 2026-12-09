@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09",
+  "banks": [
+    {
+      "file": "bank_001.json",
+      "name": "考研政治1000题",
+      "count": 1000,
+      "updatedAt": "2026-12-09"
+    }
+  ]
+}
